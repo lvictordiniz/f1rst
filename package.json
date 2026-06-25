@@ -1,0 +1,23 @@
+{
+  "name": "cypress-bdd-automationexercise",
+  "version": "1.0.0",
+  "description": "Testes BDD com Cypress + Cucumber no Automation Exercise",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:login": "cypress run --spec cypress/e2e/features/login.feature",
+    "cy:run:busca": "cypress run --spec cypress/e2e/features/busca.feature",
+    "cy:run:carrinho": "cypress run --spec cypress/e2e/features/carrinho.feature"
+  },
+  "cypress-cucumber-preprocessor": {
+    "nonGlobalStepDefinitions": false,
+    "stepDefinitions": "cypress/support/step_definitions/**/*.js"
+  },
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^24.0.1",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.8",
+    "@cypress/webpack-preprocessor": "^7.1.1",
+    "cypress": "^13.0.0",
+    "webpack": "^5.107.2"
+  }
+}
